@@ -1,0 +1,17 @@
+print("welcome to pizza hunt")
+bill = 0
+size = input("what size pizza do u want S M or L ")
+if (size == "s"):
+ bill = 15
+elif (size == "m"):
+ bill = 20
+elif (size == "l"):
+ bill = 30
+pepperoine = input("do u need extra pepperonie?? if yes type y if no type n ")
+if pepperoine == "y":
+ bill += 2
+cheese = input("do u need some extra cheese? if yes type y if no type n ")
+if cheese == "y":
+  bill += 5
+print(f"the total bill is ${bill}")
+
