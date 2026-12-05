@@ -1,0 +1,18 @@
+print("welcome to the sky ride")
+bill = 0
+height = int(input("enter your height in cm "))
+if height > 120:
+ age = int(input("enter your age "))
+ if (age <= 10):
+  bill = 5
+ elif (age <= 18):
+  bill = 10
+ else :
+  bill = 20
+ photos = input("do u want photos? if yes type y if no type n ")
+ if (photos == "y"):
+  bill += 3
+
+  print(f"the total bill is ${ bill }")
+else:
+ print("sorry you are not eligible for the ride you have to grow taller")
