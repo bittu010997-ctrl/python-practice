@@ -1,0 +1,9 @@
+name = input('whats the name ')
+
+match name:
+  case "harry" | "hermione" | "ron":
+    print('Gryffindor')
+  case "draco":
+    print('slytherin')
+  case _:
+    print('who?')
