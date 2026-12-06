@@ -1,0 +1,9 @@
+def main():
+  x = int(input('whats x? '))
+  print("x square is: ", square(x))
+
+def square(n):
+  return pow(n, 2)
+  #if we havent use the return the value isnt going to print
+
+main() #we calling the main function to execute
